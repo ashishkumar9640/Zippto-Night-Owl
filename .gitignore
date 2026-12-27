@@ -1,0 +1,5 @@
+__pycache__/
+.venv/
+*.py[cod]
+*.duckdb
+.streamlit/secrets.toml
